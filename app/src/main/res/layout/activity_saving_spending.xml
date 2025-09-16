@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#2E2E2E"
+    tools:context=".SavingSpendingActivity">
+
+    <TextView
+        android:id="@+id/errorText2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#ED0D0D"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.546" />
+
+    <TextView
+        android:id="@+id/spendTotal"
+        android:layout_width="149dp"
+        android:layout_height="49dp"
+        android:background="#E6E6E6"
+        android:fontFamily="@font/fascinate_inline"
+        android:gravity="center"
+        android:textColor="#1B1B1B"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.874"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/spendingtitle3"
+        app:layout_constraintVertical_bias="0.069" />
+
+    <TextView
+        android:id="@+id/moneysigntext5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="$"
+        android:textColor="#FFFFFF"
+        android:textSize="30sp"
+        app:layout_constraintBottom_toBottomOf="@+id/spendTotal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.407"
+        app:layout_constraintStart_toEndOf="@+id/spendTotal"
+        app:layout_constraintTop_toTopOf="@+id/spendTotal"
+        app:layout_constraintVertical_bias="0.333" />
+
+    <TextView
+        android:id="@+id/saveTotal"
+        android:layout_width="153dp"
+        android:layout_height="51dp"
+        android:background="#E6E6E6"
+        android:fontFamily="@font/fascinate_inline"
+        android:gravity="center"
+        android:textColor="#1B1B1B"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/spendTotal"
+        app:layout_constraintHorizontal_bias="0.346"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/savingtitle2"
+        app:layout_constraintVertical_bias="0.089" />
+
+    <TextView
+        android:id="@+id/moneysigntext3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="$"
+        android:textColor="#FFFFFF"
+        android:textSize="30sp"
+        app:layout_constraintBottom_toBottomOf="@+id/saveTotal"
+        app:layout_constraintEnd_toStartOf="@+id/spendTotal"
+        app:layout_constraintHorizontal_bias="0.205"
+        app:layout_constraintStart_toEndOf="@+id/saveTotal"
+        app:layout_constraintTop_toTopOf="@+id/saveTotal"
+        app:layout_constraintVertical_bias="0.857" />
+
+    <TextView
+        android:id="@+id/savingtitle2"
+        android:layout_width="175dp"
+        android:layout_height="115dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginRight="12dp"
+        android:background="#E6E6E6"
+        android:fontFamily="@font/fascinate_inline"
+        android:gravity="center"
+        android:text="Total to Save is..."
+        android:textColor="#1B1B1B"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/spendingtitle3"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.686" />
+
+    <TextView
+        android:id="@+id/spendingtitle3"
+        android:layout_width="175dp"
+        android:layout_height="115dp"
+        android:background="#E6E6E6"
+        android:fontFamily="@font/fascinate_inline"
+        android:gravity="center"
+        android:text="Total Spending money is..."
+        android:textColor="#1B1B1B"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/savingtitle2"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.686" />
+
+    <TextView
+        android:id="@+id/percenttext3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="%"
+        android:textColor="#FFFFFF"
+        android:textSize="30sp"
+        app:layout_constraintBottom_toBottomOf="@+id/spendingPer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.089"
+        app:layout_constraintStart_toEndOf="@+id/spendingPer"
+        app:layout_constraintTop_toTopOf="@+id/spendingPer"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <TextView
+        android:id="@+id/percenttext2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="%"
+        android:textColor="#FFFFFF"
+        android:textSize="30sp"
+        app:layout_constraintBottom_toBottomOf="@+id/savingPer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.089"
+        app:layout_constraintStart_toEndOf="@+id/savingPer"
+        app:layout_constraintTop_toTopOf="@+id/savingPer"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <TextView
+        android:id="@+id/moneysigntext4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="7dp"
+        android:layout_marginLeft="7dp"
+        android:layout_marginBottom="3dp"
+        android:text="$"
+        android:textColor="#FFFFFF"
+        android:textSize="30sp"
+        app:layout_constraintBottom_toBottomOf="@+id/moneyGained"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.089"
+        app:layout_constraintStart_toEndOf="@+id/moneyGained"
+        app:layout_constraintTop_toTopOf="@+id/moneyGained"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <EditText
+        android:id="@+id/spendingPer"
+        android:layout_width="108dp"
+        android:layout_height="43dp"
+        android:background="#818181"
+        android:ems="10"
+        android:inputType="numberDecimal"
+        app:layout_constraintBottom_toBottomOf="@+id/spendingpercenttitle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.686"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/spendingpercenttitle"
+        app:layout_constraintVertical_bias="0.555" />
+
+    <EditText
+        android:id="@+id/savingPer"
+        android:layout_width="108dp"
+        android:layout_height="43dp"
+        android:background="#818181"
+        android:ems="10"
+        android:inputType="numberDecimal"
+        app:layout_constraintBottom_toBottomOf="@+id/savingpercenttext"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.686"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/savingpercenttext"
+        app:layout_constraintVertical_bias="0.703" />
+
+    <EditText
+        android:id="@+id/moneyGained"
+        android:layout_width="108dp"
+        android:layout_height="43dp"
+        android:background="#818181"
+        android:ems="10"
+        android:inputType="numberDecimal"
+        app:layout_constraintBottom_toBottomOf="@+id/moneygainedtext2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.151"
+        app:layout_constraintStart_toEndOf="@+id/moneygainedtext2"
+        app:layout_constraintTop_toTopOf="@+id/moneygainedtext2"
+        app:layout_constraintVertical_bias="0.592" />
+
+    <TextView
+        android:id="@+id/spendingpercenttitle"
+        android:layout_width="144dp"
+        android:layout_height="70dp"
+        android:background="#E6E6E6"
+        android:fontFamily="@font/fascinate_inline"
+        android:gravity="center"
+        android:text="Spending Percentage:"
+        android:textColor="#1B1B1B"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.172"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/savingpercenttext"
+        app:layout_constraintVertical_bias="0.022" />
+
+    <TextView
+        android:id="@+id/savingpercenttext"
+        android:layout_width="144dp"
+        android:layout_height="70dp"
+        android:background="#E6E6E6"
+        android:fontFamily="@font/fascinate_inline"
+        android:gravity="center"
+        android:text="Saving Percentage:"
+        android:textColor="#1B1B1B"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.172"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.344" />
+
+    <TextView
+        android:id="@+id/moneygainedtext2"
+        android:layout_width="144dp"
+        android:layout_height="70dp"
+        android:background="#E6E6E6"
+        android:fontFamily="@font/fascinate_inline"
+        android:gravity="center"
+        android:text="Money Gained:"
+        android:textColor="#1B1B1B"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.176"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.192" />
+
+    <TextView
+        android:id="@+id/SStitle"
+        android:layout_width="180dp"
+        android:layout_height="102dp"
+        android:fontFamily="@font/fascinate_inline"
+        android:gravity="center"
+        android:text="Savings and Spendings Calculator"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.007" />
+
+    <Button
+        android:id="@+id/SShome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Home"
+        app:backgroundTint="#2B9CE6"
+        app:layout_constraintBottom_toBottomOf="@+id/SStitle"
+        app:layout_constraintEnd_toStartOf="@+id/SStitle"
+        app:layout_constraintHorizontal_bias="0.559"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.542" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

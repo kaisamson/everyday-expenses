@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#2E2E2E"
+    tools:context=".SavingsCountdownActivity">
+
+    <TextView
+        android:id="@+id/errorText3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#ED0D0D"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.503"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.532" />
+
+    <TextView
+        android:id="@+id/grandTotal3"
+        android:layout_width="300dp"
+        android:layout_height="75dp"
+        android:background="#E6E6E6"
+        android:fontFamily="@font/fascinate_inline"
+        android:gravity="center"
+        android:textColor="#1B1B1B"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/savingtitle"
+        app:layout_constraintVertical_bias="0.089" />
+
+    <TextView
+        android:id="@+id/savingtitle"
+        android:layout_width="175dp"
+        android:layout_height="115dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginRight="12dp"
+        android:background="#E6E6E6"
+        android:fontFamily="@font/fascinate_inline"
+        android:gravity="center"
+        android:text="Paychecks and Time to Goal:"
+        android:textColor="#1B1B1B"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.526"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.67" />
+
+    <EditText
+        android:id="@+id/savingsgoalinput"
+        android:layout_width="108dp"
+        android:layout_height="43dp"
+        android:layout_marginEnd="96dp"
+        android:layout_marginRight="96dp"
+        android:background="#818181"
+        android:ems="10"
+        android:inputType="numberDecimal"
+        app:layout_constraintBottom_toBottomOf="@+id/moneygoaltext"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.151"
+        app:layout_constraintStart_toEndOf="@+id/moneygainedtext2"
+        app:layout_constraintTop_toTopOf="@+id/moneygoaltext"
+        app:layout_constraintVertical_bias="0.481" />
+
+    <TextView
+        android:id="@+id/moneysigntext7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="3dp"
+        android:text="$"
+        android:textColor="#FFFFFF"
+        android:textSize="30sp"
+        app:layout_constraintBottom_toBottomOf="@+id/savingsgoalinput"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.088"
+        app:layout_constraintStart_toEndOf="@+id/savingsgoalinput"
+        app:layout_constraintTop_toTopOf="@+id/savingsgoalinput"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <EditText
+        android:id="@+id/paycheck"
+        android:layout_width="108dp"
+        android:layout_height="43dp"
+        android:layout_marginEnd="96dp"
+        android:layout_marginRight="96dp"
+        android:background="#818181"
+        android:ems="10"
+        android:inputType="numberDecimal"
+        app:layout_constraintBottom_toBottomOf="@+id/moneyperpaytext"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.151"
+        app:layout_constraintStart_toEndOf="@+id/moneygainedtext2"
+        app:layout_constraintTop_toTopOf="@+id/moneyperpaytext"
+        app:layout_constraintVertical_bias="0.592" />
+
+    <TextView
+        android:id="@+id/moneysigntext6"
+        android:layout_width="20dp"
+        android:layout_height="36dp"
+        android:layout_marginBottom="3dp"
+        android:text="$"
+        android:textColor="#FFFFFF"
+        android:textSize="30sp"
+        app:layout_constraintBottom_toBottomOf="@+id/paycheck"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.089"
+        app:layout_constraintStart_toEndOf="@+id/paycheck"
+        app:layout_constraintTop_toTopOf="@+id/paycheck"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <TextView
+        android:id="@+id/moneyperpaytext"
+        android:layout_width="144dp"
+        android:layout_height="70dp"
+        android:background="#E6E6E6"
+        android:fontFamily="@font/fascinate_inline"
+        android:gravity="center"
+        android:text="Money Each Paycheck:"
+        android:textColor="#1B1B1B"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.176"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.192" />
+
+    <TextView
+        android:id="@+id/payperiodtext"
+        android:layout_width="144dp"
+        android:layout_height="70dp"
+        android:background="#E6E6E6"
+        android:fontFamily="@font/fascinate_inline"
+        android:gravity="center"
+        android:text="Payment Period:"
+        android:textColor="#1B1B1B"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/spinner"
+        app:layout_constraintHorizontal_bias="0.746"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.317" />
+
+    <TextView
+        android:id="@+id/moneygoaltext"
+        android:layout_width="144dp"
+        android:layout_height="70dp"
+        android:background="#E6E6E6"
+        android:fontFamily="@font/fascinate_inline"
+        android:gravity="center"
+        android:text="Savings Goal:"
+        android:textColor="#1B1B1B"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.176"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.441" />
+
+    <TextView
+        android:id="@+id/SCtitle"
+        android:layout_width="202dp"
+        android:layout_height="59dp"
+        android:fontFamily="@font/fascinate_inline"
+        android:gravity="center"
+        android:text="Savings Countdown"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.023" />
+
+    <Button
+        android:id="@+id/SChome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Home"
+        app:backgroundTint="#2B9CE6"
+        app:layout_constraintBottom_toBottomOf="@+id/SCtitle"
+        app:layout_constraintEnd_toStartOf="@+id/SCtitle"
+        app:layout_constraintHorizontal_bias="0.636"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <Spinner
+        android:id="@+id/spinner"
+        android:layout_width="152dp"
+        android:layout_height="54dp"
+        android:layout_marginEnd="52dp"
+        android:layout_marginRight="52dp"
+        android:background="#818181"
+        app:layout_constraintBottom_toTopOf="@+id/savingsgoalinput"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/paycheck"
+        app:layout_constraintVertical_bias="0.492" />
+</androidx.constraintlayout.widget.ConstraintLayout>
